@@ -6,4 +6,4 @@
 [Get maskArea Jquery Plugin](https://github.com/sreejithkarthikeyan/maskArea.wiki.git)
 
 ### Created By : Sreejith k s
-[Contact](mailTo:sreeksleo@gmail.com)
+[Contact](mailto:sreeksleo@gmail.com)
